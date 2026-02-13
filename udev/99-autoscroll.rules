@@ -1,0 +1,2 @@
+# udev 规则：让 input 组可访问 uinput
+KERNEL=="uinput", GROUP="input", MODE="0660"

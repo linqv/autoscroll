@@ -1,0 +1,7 @@
+{
+  "uuid": "autoscroll-overlay@autoscroll",
+  "name": "Autoscroll Overlay",
+  "description": "Draws a small pointer-shaped autoscroll indicator in GNOME Shell.",
+  "version": 1,
+  "shell-version": ["45", "46", "47", "48", "49"]
+}
