@@ -231,7 +231,3 @@ journalctl --user -u autoscroll.service -n 100 --no-pager
 
 请先停用类似工具后再安装/运行，例如 `imwheel`、`keyd`、`input-remapper`。
 
-## 开发者补充
-
-- 构建与测试细节、代码规范见 `AGENTS.md`
-- 本 README 侧重最终用户使用说明
